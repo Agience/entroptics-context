@@ -7,8 +7,8 @@ name: publish
 #
 # `release: published` covers every future version: cut a release, this uploads it.
 # `workflow_dispatch` covers a release that already exists, so a tag can be published
-# without re-cutting it — re-cutting would archive a second copy on Zenodo and mint a
-# second DOI for the same code.
+# without re-cutting it. A published release also gets its Zenodo version, with the
+# paper as its own file (the zenodo job); a version already on Zenodo is skipped.
 
 on:
   release:
@@ -55,3 +55,11 @@ jobs:
           name: dist
           path: dist/
       - uses: pypa/gh-action-pypi-publish@release/v1
+
+  zenodo:
+    if: github.event_name == 'release'
+    uses: Agience/entroptics/.github/workflows/zenodo.yml@main
+    with:
+      tag: ${{ github.event.release.tag_name }}
+      pdf: research/PAPER.pdf
+    secrets: inherit
