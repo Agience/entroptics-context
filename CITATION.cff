@@ -10,8 +10,8 @@ authors:
     affiliation: Ikailo
 repository-code: "https://github.com/Agience/entroptics-context"
 url: "https://agience.ai"
-license: AGPL-3.0-only
-version: 0.3.0
+license: Apache-2.0
+version: 0.4.0
 doi: "10.5281/zenodo.22313961"
 date-released: "2026-11-10"
 identifiers:

@@ -1,7 +1,7 @@
 # entroptics-context
 
 [![CI](https://github.com/Agience/entroptics-context/actions/workflows/ci.yml/badge.svg)](https://github.com/Agience/entroptics-context/actions/workflows/ci.yml)
-[![Licence: AGPL-3.0-only or commercial](https://img.shields.io/badge/licence-AGPL--3.0--only%20or%20commercial-blue)](LICENSE)
+[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/entroptics-context)](https://pypi.org/project/entroptics-context/)
 [![Python](https://img.shields.io/pypi/pyversions/entroptics-context)](https://pypi.org/project/entroptics-context/)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](https://github.com/Agience/entroptics-context/blob/main/research/PAPER.pdf)
@@ -177,8 +177,7 @@ citation and the construction.
 
 Security issues: email connect@agience.ai rather than opening a public issue.
 
-AGPL-3.0-only, or a commercial licence — see [`LICENSE`](LICENSE), [`COMMERCIAL_LICENSE.md`](COMMERCIAL_LICENSE.md),
-[`NOTICE`](NOTICE) and [`CLA.md`](CLA.md).
+Apache-2.0 — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
 
 ## Declaration of generative AI use
 

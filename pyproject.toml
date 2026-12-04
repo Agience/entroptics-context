@@ -1,8 +1,8 @@
 [project]
 name = "entroptics-context"
-license = "AGPL-3.0-only"
-license-files = ["LICENSE", "NOTICE", "COMMERCIAL_LICENSE.md"]
-version = "0.3.0"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+version = "0.4.0"
 description = "Read a multi-source LLM context as the subspace it resolves, not as a centroid: locate prompt injections and off-source answers, with no trained model and no tuned constant."
 readme = "README.md"
 requires-python = ">=3.11"
